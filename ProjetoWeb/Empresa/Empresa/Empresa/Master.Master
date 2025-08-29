@@ -1,0 +1,49 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Master.Master.cs" Inherits="Empresa.WEB.Master" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="assets/css/all.min.css" rel="stylesheet" />
+    <link href="assets/css/style.css" rel="stylesheet" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <header class="text-bg-ligth shadow-lg p-3 bg-body-secondary rounded">
+        <div class="row align-items-center justify-content-center ">
+            <div class="col text-center" id="menu-link">
+                <a class="w-100 btn btn-outline-secondary shadow" href="Index.aspx">Empresas</a>
+            </div>
+            <div class="col text-center" id="menu-link">
+                <a class="w-100 btn btn-outline-secondary shadow" href="CadastrarEmpresa.aspx">Cadastro de Empresa</a>
+            </div>
+            <div class="col text-center" id="menu-link">
+                <a class="w-100 btn btn-outline-secondary shadow" href="Departamentos.aspx">Departamentos</a>
+            </div>
+            <div class="col text-center" id="menu-link">
+                <a class="w-100 btn btn-outline-secondary shadow" href="CadastrarDepartamento.aspx">Cadastro de Departamento</a>
+            </div>
+            <div class="col text-center" id="menu-link">
+                <a class="w-100 btn btn-outline-secondary shadow" href="Empregados.aspx">Cadastro de Empregados</a>
+            </div>
+
+        </div>
+    </header>
+    <main class="p-3" >
+        <form id="form1" runat="server">
+            <div>
+                <asp:ContentPlaceHolder ID="body" runat="server">
+                </asp:ContentPlaceHolder>
+            </div>
+        </form>
+    </main>
+    <footer class="mx-auto shadow-lg p-3"></footer>
+    <script src="assets/js/jquery-3.7.1.min.js"></script>
+    <script src="assets/js/all.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <asp:ContentPlaceHolder ID="scripts" runat="server">
+    </asp:ContentPlaceHolder>
+</body>
+</html>

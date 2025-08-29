@@ -1,0 +1,6 @@
+D:\ProjetosVS\Empresa\Empresa\EmpresaDAO\obj\Debug\EmpresaDAO.csproj.AssemblyReference.cache
+D:\ProjetosVS\Empresa\Empresa\EmpresaDAO\obj\Debug\EmpresaDAO.csproj.CoreCompileInputs.cache
+D:\ProjetosVS\Empresa\Empresa\EmpresaDAO\bin\Debug\EmpresaDAO.dll
+D:\ProjetosVS\Empresa\Empresa\EmpresaDAO\bin\Debug\EmpresaDAO.pdb
+D:\ProjetosVS\Empresa\Empresa\EmpresaDAO\obj\Debug\EmpresaDAO.dll
+D:\ProjetosVS\Empresa\Empresa\EmpresaDAO\obj\Debug\EmpresaDAO.pdb

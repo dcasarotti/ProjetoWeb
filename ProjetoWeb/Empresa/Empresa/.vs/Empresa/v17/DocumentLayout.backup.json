@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ProjetosVS\\Empresa\\Empresa\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{14491030-BCB0-4F98-883A-7A909BE4C064}|Empresa\\Empresa.csproj|d:\\projetosvs\\empresa\\empresa\\empresa\\empregados.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14491030-BCB0-4F98-883A-7A909BE4C064}|Empresa\\Empresa.csproj|solutionrelative:empresa\\empregados.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14491030-BCB0-4F98-883A-7A909BE4C064}|Empresa\\Empresa.csproj|D:\\ProjetosVS\\Empresa\\Empresa\\empresa\\cadastrarempregado.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{14491030-BCB0-4F98-883A-7A909BE4C064}|Empresa\\Empresa.csproj|solutionrelative:empresa\\cadastrarempregado.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14491030-BCB0-4F98-883A-7A909BE4C064}|Empresa\\Empresa.csproj|d:\\projetosvs\\empresa\\empresa\\empresa\\cadastrarempregado.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14491030-BCB0-4F98-883A-7A909BE4C064}|Empresa\\Empresa.csproj|solutionrelative:empresa\\cadastrarempregado.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64A33C1E-347D-40C2-ACF4-7DF08ACB56D3}|EmpresaDAO\\EmpresaDAO.csproj|d:\\projetosvs\\empresa\\empresa\\empresadao\\empregadobasedao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64A33C1E-347D-40C2-ACF4-7DF08ACB56D3}|EmpresaDAO\\EmpresaDAO.csproj|solutionrelative:empresadao\\empregadobasedao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 190,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Empregados.aspx.cs",
+              "DocumentMoniker": "D:\\ProjetosVS\\Empresa\\Empresa\\Empresa\\Empregados.aspx.cs",
+              "RelativeDocumentMoniker": "Empresa\\Empregados.aspx.cs",
+              "ToolTip": "D:\\ProjetosVS\\Empresa\\Empresa\\Empresa\\Empregados.aspx.cs",
+              "RelativeToolTip": "Empresa\\Empregados.aspx.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAADgv1cAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T20:24:10.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CadastrarEmpregado.aspx.cs",
+              "DocumentMoniker": "D:\\ProjetosVS\\Empresa\\Empresa\\Empresa\\CadastrarEmpregado.aspx.cs",
+              "RelativeDocumentMoniker": "Empresa\\CadastrarEmpregado.aspx.cs",
+              "ToolTip": "D:\\ProjetosVS\\Empresa\\Empresa\\Empresa\\CadastrarEmpregado.aspx.cs",
+              "RelativeToolTip": "Empresa\\CadastrarEmpregado.aspx.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwCwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T20:18:45.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CadastrarEmpregado.aspx",
+              "DocumentMoniker": "D:\\ProjetosVS\\Empresa\\Empresa\\Empresa\\CadastrarEmpregado.aspx",
+              "RelativeDocumentMoniker": "Empresa\\CadastrarEmpregado.aspx",
+              "ToolTip": "D:\\ProjetosVS\\Empresa\\Empresa\\Empresa\\CadastrarEmpregado.aspx",
+              "RelativeToolTip": "Empresa\\CadastrarEmpregado.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-29T19:58:48.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmpregadoBaseDAO.cs",
+              "DocumentMoniker": "D:\\ProjetosVS\\Empresa\\Empresa\\EmpresaDAO\\EmpregadoBaseDAO.cs",
+              "RelativeDocumentMoniker": "EmpresaDAO\\EmpregadoBaseDAO.cs",
+              "ToolTip": "D:\\ProjetosVS\\Empresa\\Empresa\\EmpresaDAO\\EmpregadoBaseDAO.cs",
+              "RelativeToolTip": "EmpresaDAO\\EmpregadoBaseDAO.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAwwGIAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T20:17:02.914Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

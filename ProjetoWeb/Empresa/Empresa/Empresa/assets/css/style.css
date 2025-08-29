@@ -1,0 +1,12 @@
+#menu-link {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+#h1Titulo {
+    font-weight: normal;
+    display: block;
+    width: 100%;
+    text-align: center;
+    color: slategray;
+}
